@@ -1,0 +1,10 @@
+<h2>Iniciar sesión</h2>
+<form (ngSubmit)="onLogin()">
+  <label>Correo</label>
+  <input type="email" name="email" [(ngModel)]="credentials.email" required>
+
+  <label>Contraseña</label>
+  <input type="password" name="password" [(ngModel)]="credentials.password" required>
+
+  <button type="submit">Entrar</button>
+</form>
